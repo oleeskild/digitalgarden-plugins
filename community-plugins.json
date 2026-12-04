@@ -254,5 +254,13 @@
     "description": "Draws Callout Studio's heading and inline callouts in your garden, and gives block callouts the colors and icons you set up in Obsidian.",
     "repo": "Callout-Studio/digital-garden",
     "screenshot": "screenshot.png"
+  },
+  {
+    "id": "scrollbars",
+    "name": "Scrollbars",
+    "author": "err510",
+    "description": "Sets the garden's scrollbar state (hidden, on hover, or always visible) and scrolls the right column on a single bar.",
+    "repo": "err510/garden-plugin-scrollbars",
+    "screenshot": "screenshot.png"
   }
 ]
