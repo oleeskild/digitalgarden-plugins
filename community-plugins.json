@@ -270,5 +270,13 @@
     "description": "Renders embedded callouts cleanly without extra embed frames, links titles back to published source notes, and adds callout hover previews and jump highlights.",
     "repo": "koltensaccount/garden-plugin-callout-links",
     "screenshot": "screenshot.png"
+  },
+  {
+    "id": "bilingual",
+    "name": "Bilingual",
+    "author": "Huaiyuan Jing",
+    "description": "Lets readers switch between two Markdown versions of a note at the same URL, with localized titles, tags, and search previews.",
+    "repo": "Huaiyuan-Jing/dg-bilingual",
+    "screenshot": "screenshot.png"
   }
 ]
