@@ -271,4 +271,12 @@
     "repo": "koltensaccount/garden-plugin-callout-links",
     "screenshot": "screenshot.png"
   }
+  {
+  "id": "fastcomments",
+  "name": "FastComments",
+  "author": "Aviv Sharon",
+  "description": "Comments under every note, powered by FastComments.",
+  "repo": "AvivSharon/garden-plugin-fastcomments",
+  "screenshot": "screenshot.png"
+  }
 ]
